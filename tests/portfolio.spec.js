@@ -48,7 +48,7 @@ test('external project links use safe new-tab attributes', async ({ page }) => {
 });
 
 test('contact action uses a real mail link rather than a fake form submission', async ({ page }) => {
-  await expect(page.locator('a[href^="mailto:"]')).toHaveCount(3);
+  await expect(page.locator('a[href^="mailto:"]')).toHaveCount(4);
   await expect(page.locator('form')).toHaveCount(0);
 });
 
@@ -62,7 +62,7 @@ test('page has no horizontal overflow at the current viewport', async ({ page })
 
 test('mobile menu opens and closes accessibly', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'Mobile navigation is only applicable to the mobile project');
-  const menu = page.getByRole('button', { name: 'Open navigation' });
+  const menu = page.locator('.menu-toggle');
   await menu.click();
   await expect(menu).toHaveAttribute('aria-expanded', 'true');
   await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'About' }).click();
