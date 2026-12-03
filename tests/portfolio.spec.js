@@ -71,3 +71,12 @@ test('mobile menu opens and closes accessibly', async ({ page }) => {
   await page.getByRole('navigation', { name: 'Primary navigation' }).getByRole('link', { name: 'About' }).click();
   await expect(menu).toHaveAttribute('aria-expanded', 'false');
 });
+
+test('Toptal credential is visible and links safely to the verified profile', async ({ page }) => {
+  const credential = page.getByRole('link', { name: /Top 3% Talent, vetted by Toptal/i });
+  await expect(credential).toBeVisible();
+  await expect(credential).toHaveAttribute('href', 'https://www.toptal.com/developers/resume/umair-haider1#nOzOVb');
+  await expect(credential).toHaveAttribute('target', '_blank');
+  await expect(credential).toHaveAttribute('rel', /noopener/);
+  await expect(credential).toContainText('Hire me');
+});
