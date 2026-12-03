@@ -3,7 +3,7 @@
 A static-first professional portfolio built by following **Book 02 — Build a Professional Portfolio Website** from the AI App Builder Prompt Books.
 
 **Design approval:** Editorial Engineering (Direction A), with both light and dark themes.  
-**Primary stack:** HTML, CSS, vanilla JavaScript, GitHub Pages, Playwright.  
+**Primary stack:** HTML, CSS, vanilla JavaScript, Vercel, Playwright.  
 **Content workflow:** Git-backed source files.  
 **Backend/database:** Not required for the approved scope.
 
@@ -18,7 +18,7 @@ Present Umair's professional positioning, capabilities, selected public work and
 - Responsive navigation and project category filters.
 - Semantic landmarks, skip link, keyboard focus and reduced-motion support.
 - Six verified public GitHub project destinations.
-- Email, LinkedIn, Medium and Upwork contact/profile links.
+- Email, LinkedIn, Medium and Upwork contact/profile links.\n- Toptal Top 3% Talent credential with a direct, safely opened profile/hiring link.
 - SEO metadata, canonical URL, sitemap, robots policy and social preview asset.
 - Custom not-found page.
 - Playwright browser tests and GitHub Actions workflow.
@@ -77,7 +77,7 @@ The repository includes browser tests and a CI workflow. These are test definiti
 - [ ] Contrast review against WCAG 2.2 AA target
 - [ ] Visual review at 320–375px, tablet, laptop and wide desktop
 - [ ] Content and permission owner sign-off
-- [ ] GitHub Pages deployment and production URL verification
+- [x] Vercel production deployment and custom-domain URL verification
 
 ## Book 02 prompt traceability
 
