@@ -11,6 +11,7 @@ test('homepage communicates the portfolio owner and positioning', async ({ page 
 });
 
 test('primary navigation reaches the main portfolio sections', async ({ page }) => {
+  if ((page.viewportSize()?.width ?? 1024) <= 700) await page.locator('.menu-toggle').click();
   const nav = page.getByRole('navigation', { name: 'Primary navigation' });
   await expect(nav.getByRole('link', { name: 'About' })).toHaveAttribute('href', '#about');
   await expect(nav.getByRole('link', { name: 'Capabilities' })).toHaveAttribute('href', '#capabilities');
@@ -62,8 +63,8 @@ test('page has no horizontal overflow at the current viewport', async ({ page })
   expect(dimensions.content).toBeLessThanOrEqual(dimensions.viewport);
 });
 
-test('mobile menu opens and closes accessibly', async ({ page, isMobile }) => {
-  test.skip(!isMobile, 'Mobile navigation is only applicable to the mobile project');
+test('mobile menu opens and closes accessibly', async ({ page }) => {
+  test.skip((page.viewportSize()?.width ?? 1024) > 700, 'Mobile navigation is only applicable to the mobile project');
   const menu = page.locator('.menu-toggle');
   await menu.click();
   await expect(menu).toHaveAttribute('aria-expanded', 'true');
