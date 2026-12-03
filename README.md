@@ -36,7 +36,7 @@ npm run serve
 
 Open http://localhost:4173.
 
-The site itself has no runtime package dependency. Node/npm and Playwright are used only for automated verification. Python's standard-library HTTP server is used for local preview.
+The site itself has no runtime package dependency. Node/npm and Playwright are used only for automated verification. CI currently uses `npm install`; a committed `package-lock.json` is still outstanding and should be added before routine dependency upgrades to make test-tool resolution fully reproducible. Python's standard-library HTTP server is used for local preview.
 
 ## Content maintenance
 
