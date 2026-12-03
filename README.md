@@ -68,10 +68,11 @@ Confirm the Pages URL and update canonical/social metadata and sitemap if GitHub
 
 The repository includes browser tests and a CI workflow. These are test definitions, not proof that the workflow has passed. Record actual GitHub Actions results before marking browser validation PASS.
 
-- [ ] Clean dependency install
-- [ ] Playwright browser installation
-- [ ] Desktop browser suite
-- [ ] Mobile browser suite
+- [x] Clean dependency install — GitHub Actions completed successfully; npm reported 0 vulnerabilities in the installed dependency tree.
+- [x] Playwright Chromium installation — GitHub Actions.
+- [x] Desktop browser suite — passed.
+- [x] Mobile browser suite — passed.
+- [x] Combined result: 15 passed, 1 expected skip (mobile-only navigation test skipped on desktop). [PR workflow run](https://github.com/umair-sqa/experiment-portfolio/actions/runs/47174624583).
 - [ ] Manual keyboard and screen-reader spot checks
 - [ ] Contrast review against WCAG 2.2 AA target
 - [ ] Visual review at 320–375px, tablet, laptop and wide desktop
