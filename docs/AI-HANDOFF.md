@@ -47,4 +47,6 @@ Use the public profile README as the source of truth. Do not invent employers, c
 
 ## Current evidence boundary
 
-Files have been committed to the implementation branch. This handoff does not claim the site has passed browser tests, accessibility review, visual QA, security audit or deployment verification.
+GitHub Actions run 21 completed successfully: 15 Playwright tests passed and one desktop-only skip was expected because the mobile navigation test is not applicable to desktop. The suite covers homepage positioning, section navigation, filters, theme toggle, safe project links, email contact behaviour, horizontal overflow at tested viewports and mobile menu operation.
+
+Manual keyboard/screen-reader, contrast, visual review, owner content sign-off, full security review and GitHub Pages deployment remain NOT RUN. The passing browser suite is not evidence of those manual gates.
