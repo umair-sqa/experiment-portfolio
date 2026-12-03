@@ -37,13 +37,11 @@ Use the public profile README as the source of truth. Do not invent employers, c
 
 ## Next actions
 
-1. Run GitHub Actions and inspect actual Playwright results.
-2. Fix any failing tests before merging.
-3. Perform manual keyboard, contrast, responsive and content reviews.
-4. Confirm the canonical URL and configure GitHub Pages.
-5. Verify deployed routes, metadata, sitemap and custom 404.
-6. Update acceptance statuses only with observed evidence.
-7. Merge to `main` only after owner review.
+1. Add and commit a generated `package-lock.json` before routine dependency upgrades; current CI uses `npm install` and the latest verified install reported zero vulnerabilities.
+2. Perform manual keyboard, contrast, responsive and content reviews.
+3. Confirm the canonical URL and configure GitHub Pages.
+4. Verify deployed routes, metadata, sitemap and custom 404.
+5. Update acceptance statuses only with observed evidence.
 
 ## Current evidence boundary
 
