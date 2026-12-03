@@ -30,6 +30,8 @@ test('project filters show only matching project categories', async ({ page }) =
 });
 
 test('theme control toggles between light and dark', async ({ page }) => {
+  await page.evaluate(() => localStorage.setItem('portfolio-theme', 'light'));
+  await page.reload();
   const toggle = page.getByRole('button', { name: /Switch to .* theme/ });
   await toggle.click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
